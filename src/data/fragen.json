@@ -1,0 +1,431 @@
+{
+ "runden": [
+  {
+   "runde": "Runde 1 · Name und Anfänge",
+   "fragen": [
+    {
+     "typ": "mc",
+     "frage": "In welchem Jahr wird Adorf zum ersten Mal in einer Urkunde erwähnt?",
+     "antwort": "1120 (Urkunde nach dem 9. Februar 1120). Daher auch der Vereinsname",
+     "seite": 30,
+     "punkte": 1,
+     "optionen": [
+      "1066",
+      "1120",
+      "1848",
+      "Gestern"
+     ],
+     "richtig": 1
+    },
+    {
+     "typ": "mc",
+     "frage": "Im Winkel welcher zwei Gewässer liegt Adorf?",
+     "antwort": "Rhene und Wirme",
+     "seite": 30,
+     "punkte": 1,
+     "optionen": [
+      "Rhein und Main",
+      "Rhene und Wirme",
+      "Eder und Fulda",
+      "Diemel und Twiste"
+     ],
+     "richtig": 1
+    },
+    {
+     "typ": "mc",
+     "frage": "Was bedeutet der Ortsname Adorf?",
+     "antwort": "„Bäuerliche Siedlung am Wasser“ (die erste Silbe bedeutet Wasser, Bachlauf)",
+     "seite": 30,
+     "punkte": 2,
+     "optionen": [
+      "„Dorf der Adler“",
+      "„Bäuerliche Siedlung am Wasser“",
+      "„Erstes Dorf im Alphabet“",
+      "„Dorf am Berg“"
+     ],
+     "richtig": 1
+    },
+    {
+     "typ": "mc",
+     "frage": "Welcher dieser Adorfer Vereine ist der älteste?",
+     "antwort": "Die Historische Schützengesellschaft, Vorläufer ist die Bruderschaft von 1514 (Knappen 1875, Liedertafel 1879, Feuerwehr 1883)",
+     "seite": 382,
+     "punkte": 2,
+     "optionen": [
+      "Knappenverein (1875)",
+      "Liedertafel (1879)",
+      "Historische Schützengesellschaft",
+      "Freiwillige Feuerwehr (1883)"
+     ],
+     "richtig": 2
+    },
+    {
+     "typ": "schaetz",
+     "frage": "Das Abgabenregister von 1569/70 nennt 59 Zahlungspflichtige. Wie viele Einwohner hatte Adorf damals nach der Schätzung der Chronik (mit Burggütern, Pfarrei und Bergleuten)?",
+     "antwort": "474 Einwohner (59 Familien zu je 6 Personen = 354, dazu etwa 120)",
+     "seite": 150,
+     "wert": 474,
+     "punkte": 5
+    }
+   ]
+  },
+  {
+   "runde": "Runde 2 · Burg, Ritter und Markt",
+   "fragen": [
+    {
+     "typ": "mc",
+     "frage": "Welcher Ritter mit der „eisernen Hand“ nahm 1516 den Grafen Philipp II. von Waldeck gefangen?",
+     "antwort": "Götz von Berlichingen",
+     "seite": 74,
+     "punkte": 1,
+     "optionen": [
+      "Ritter Sport",
+      "Ritter Rost",
+      "Götz von Berlichingen",
+      "Prinz Eisenherz"
+     ],
+     "richtig": 2
+    },
+    {
+     "typ": "mc",
+     "frage": "In welchem Jahr wird die Burg zu Adorf zum ersten Mal in einer Urkunde genannt?",
+     "antwort": "1335 (Urkunde vom 6. Januar 1335)",
+     "seite": 52,
+     "punkte": 2,
+     "optionen": [
+      "1335",
+      "1492",
+      "1648",
+      "1802"
+     ],
+     "richtig": 0
+    },
+    {
+     "typ": "mc",
+     "frage": "Wie nannte der Volksmund den kalten Markt am St.-Gallus-Tag (16. Oktober)?",
+     "antwort": "„dat Schnottmiarket“ (Schnott = Rotz, wegen der Kälte)",
+     "seite": 123,
+     "punkte": 2,
+     "optionen": [
+      "„dat Kaldmiarket“",
+      "„dat Frostmiarket“",
+      "„dat Schnottmiarket“",
+      "„dat Mützenmiarket“"
+     ],
+     "richtig": 2
+    },
+    {
+     "typ": "mc",
+     "frage": "Wer 1595 auf dem Freimarkt Streit anfing und Adorfer schlug, wurde vor dem Gogericht Flechtdorf zu welcher Strafe verurteilt?",
+     "antwort": "20 Mark (damals viel Geld, der Marktfriede stand unter Königsbann)",
+     "seite": 124,
+     "punkte": 3,
+     "optionen": [
+      "2 Mark",
+      "20 Mark",
+      "200 Mark",
+      "Eine Runde Bier für alle"
+     ],
+     "richtig": 1
+    },
+    {
+     "typ": "schaetz",
+     "frage": "Wie viele Gulden Lösegeld sollen für den Grafen am Ende insgesamt an Götz geflossen sein? (Zur Orientierung: Drei Zentner Roggen kosteten etwa einen Gulden.)",
+     "antwort": "8.900 Gulden, also rund 26.700 Zentner Roggen (gefordert waren 8.000, Teile wurden in der Burg zu Adorf übergeben)",
+     "seite": 75,
+     "wert": 8900,
+     "punkte": 5
+    }
+   ]
+  },
+  {
+   "runde": "Runde 3 · Feuer, Bergbau, Bahn und Post",
+   "fragen": [
+    {
+     "typ": "schaetz",
+     "frage": "Wie viele Gebäude brannten beim großen Feuer am 27. August 1802 ab?",
+     "antwort": "62 Gebäude, mehr als die Hälfte des Dorfes",
+     "seite": 78,
+     "wert": 62,
+     "punkte": 5
+    },
+    {
+     "typ": "mc",
+     "frage": "Unter welchem Namen kennen die Adorfer die Klippe auf dem Martenberg?",
+     "antwort": "„Rosenschlösschen“",
+     "seite": 257,
+     "punkte": 1,
+     "optionen": [
+      "Martenbergs Mütze",
+      "Steinhäufchen",
+      "Klippi McKlippface",
+      "„Rosenschlösschen“"
+     ],
+     "richtig": 3
+    },
+    {
+     "typ": "mc",
+     "frage": "In welchem Jahr ging der erste Abschnitt der Grubenbahn von Bredelar Richtung Adorf in Betrieb?",
+     "antwort": "1874 (28. März, Bredelar bis Grube Eckefeld; 1875 bis zum Martenberg; Betrieb bis 31.12.1923)",
+     "seite": 309,
+     "punkte": 2,
+     "optionen": [
+      "1774",
+      "1874",
+      "1924",
+      "1974"
+     ],
+     "richtig": 1
+    },
+    {
+     "typ": "mc",
+     "frage": "Wie schnell durften die Züge der Grubenbahn talwärts höchstens fahren?",
+     "antwort": "10,8 km/h (3 m pro Sekunde), kaum schneller als ein Jogger",
+     "seite": 309,
+     "punkte": 3,
+     "optionen": [
+      "3 km/h",
+      "10,8 km/h",
+      "30 km/h",
+      "50 km/h"
+     ],
+     "richtig": 1
+    },
+    {
+     "typ": "schaetz",
+     "frage": "Wie viele Kilometer legte Postbusfahrer Karl Figge in seinem Berufsleben mit seinem Postbus zurück?",
+     "antwort": "600.000 km (1961 für 40 Dienstjahre bei der Post geehrt)",
+     "seite": 367,
+     "wert": 600000,
+     "punkte": 5
+    }
+   ]
+  },
+  {
+   "runde": "Runde 4 · Dorfleben und Anekdoten",
+   "fragen": [
+    {
+     "typ": "mc",
+     "frage": "Warum stand in Adorf bis 2014 ein Stoppschild an der Kreuzung Hamecke / Bergstraße?",
+     "antwort": "Fahrlehrer Karl Merhof stellte es eigenmächtig auf, weil es in Adorf sonst keins gab",
+     "seite": 440,
+     "punkte": 1,
+     "optionen": [
+      "Der Ortsvorsteher wollte es so",
+      "Ein Fahrlehrer hat es eigenmächtig aufgestellt, um seinen Fahrschülern die Regel beizubringen",
+      "Es war ein Geschenk der Partnergemeinde",
+      "Der Bauhof hatte es verwechselt"
+     ],
+     "richtig": 1
+    },
+    {
+     "typ": "mc",
+     "frage": "Briefträger Meier trug ein dringendes Telegramm freiwillig zu Fuß zum nächsten Telegraphenamt und marschierte danach zurück. Wohin?",
+     "antwort": "Nach Warburg, über Arolsen rund 40 km entfernt, aus Anhänglichkeit an den Postagenten König",
+     "seite": 97,
+     "punkte": 2,
+     "optionen": [
+      "Korbach",
+      "Warburg",
+      "Kassel",
+      "Dortmund"
+     ],
+     "richtig": 1
+    },
+    {
+     "typ": "mc",
+     "frage": "Apotheker Arthur Oestreich fuhr eines der ersten Autos in Waldeck. Was war seine Tochter Anna?",
+     "antwort": "Anna (1908–1989) war die erste Frau in Waldeck mit Führerschein",
+     "seite": 440,
+     "punkte": 2,
+     "optionen": [
+      "Die erste Frau in Waldeck mit Führerschein",
+      "Die erste Bürgermeisterin",
+      "Die erste Pilotin",
+      "Die erste Postbusfahrerin"
+     ],
+     "richtig": 0
+    },
+    {
+     "typ": "mc",
+     "frage": "Ein Schafdieb musste eine Stunde am Adorfer Schandpfahl stehen. Wie war er dabei „bemantelt“?",
+     "antwort": "Mit einem Schaffell. Der Schandpfahl stand an der Kirche und wurde 1848 abgeschafft",
+     "seite": 48,
+     "punkte": 2,
+     "optionen": [
+      "Mit einem Schaffell",
+      "Mit einem Kartoffelsack",
+      "Mit der Gemeindefahne",
+      "Mit einem Pappschild"
+     ],
+     "richtig": 0
+    },
+    {
+     "typ": "schaetz",
+     "frage": "Die Familie Graf betrieb auf dem Viehmarkt bis 2005 einen Pavillon. Seit wie vielen Jahren etwa?",
+     "antwort": "Rund 125 Jahre (bis 2005)",
+     "seite": 429,
+     "wert": 125,
+     "punkte": 5
+    }
+   ]
+  },
+  {
+   "runde": "Runde 5 · Kirche, Pfarrer und Sagen",
+   "fragen": [
+    {
+     "typ": "mc",
+     "frage": "Welchen dieser Pfarrer gab es wirklich in Adorf? (Das Verzeichnis der Chronik reicht bis 1238 zurück.)",
+     "antwort": "Hermann Ramspott (Pfarrer ab 1734). Auch echt: Barthold Nolten, Justus Betiken, Syffert Bockeler, Daniel Schotte",
+     "seite": 180,
+     "punkte": 3,
+     "optionen": [
+      "Johann Kunibert Schnabel",
+      "Hermann Ramspott",
+      "Barnabas Kuckuck",
+      "Friedrich Hummelsiek"
+     ],
+     "richtig": 1
+    },
+    {
+     "typ": "mc",
+     "frage": "Das Gogericht Flechtdorf musste einmal über den Pastor von Adorf urteilen. Was soll er getan haben?",
+     "antwort": "Er soll „den Pfaffen von Fasmecken geslagen“ haben, „blau und blodich“. Das Urteil ist nicht überliefert",
+     "seite": 43,
+     "punkte": 1,
+     "optionen": [
+      "Die Kirchturmuhr absichtlich verstellt",
+      "Den Pfaffen von Fasmecken blau und blutig geschlagen",
+      "Den Opferstock für ein Fass Bier geleert",
+      "Die Predigt drei Stunden überzogen"
+     ],
+     "richtig": 1
+    },
+    {
+     "typ": "mc",
+     "frage": "Pfarrer Fuldner kürzte einmal seine Predigt. Was ging danach in der Kirche schief?",
+     "antwort": "Der „Feggelvedder“ (Bälgetreter) war noch im Wirtshaus, es fehlte der Wind. Die Gemeinde sang ohne Orgel. Er schimpfte auf den Pastor, wurde aber abgesetzt",
+     "seite": 96,
+     "punkte": 3,
+     "optionen": [
+      "Die Glocken läuteten zu früh",
+      "Die Orgel blieb stumm, weil der Bälgetreter noch im Wirtshaus saß",
+      "Der Küster hatte den Kirchenschlüssel verloren",
+      "Der Lehrer verspielte sich beim Lied"
+     ],
+     "richtig": 1
+    },
+    {
+     "typ": "schaetz",
+     "frage": "Wie viele Pfarrer stehen im Verzeichnis der ursprünglichen Pfarrstelle (Patronatspfarre) von 1238 bis 1959?",
+     "antwort": "28 Namen (Eintrag 1251 lautet „ebenso“ und zählt nicht extra). Dazu kommt die zweite Pfarrstelle ab 1648",
+     "seite": 180,
+     "wert": 28,
+     "punkte": 5
+    },
+    {
+     "typ": "mc",
+     "frage": "In der Sage von der Stadt „A“ auf den Pöhlen rückte ein Hütejunge einen großen Stein beiseite. Was lag darunter?",
+     "antwort": "Der Kirchenschlüssel der versunkenen Stadt (die Häuser standen auf Pfählen im See)",
+     "seite": 446,
+     "punkte": 2,
+     "optionen": [
+      "Ein Goldschatz",
+      "Ein Bierfass",
+      "Der Kirchenschlüssel",
+      "Ein Schwert"
+     ],
+     "richtig": 2
+    }
+   ]
+  },
+  {
+   "runde": "Runde 6 · Bilderrunde",
+   "fragen": [
+    {
+     "typ": "mc",
+     "frage": "Dieser Holzturm stand von 1891 bis 1913 im Kattwinkel. Wofür wurde er gebaut?",
+     "antwort": "Steigerturm der Feuerwehr. 1913 wurde er abgebaut, das Holz kam ins neue Badehaus der Badeanstalt",
+     "seite": 440,
+     "punkte": 2,
+     "optionen": [
+      "Förderturm der Grube",
+      "Steigerturm der Feuerwehr",
+      "Aussichtsturm für Kurgäste",
+      "Sprungturm der Badeanstalt"
+     ],
+     "richtig": 1,
+     "bild": "bild-steigerturm.jpg",
+     "bildSeite": 441,
+     "bildQuelle": "Sammlung Rudolf Engelhard"
+    },
+    {
+     "typ": "mc",
+     "frage": "Was passiert hier 1922 an der Wirme auf Pohlmanns Hof?",
+     "antwort": "Schafwäsche, am Trog stehen unter anderem Louis Figge, Marie Erlemann und Fritz Emde",
+     "seite": 444,
+     "punkte": 1,
+     "optionen": [
+      "Schafmarkt",
+      "Schafwäsche",
+      "Wettbewerb im Schafescheren",
+      "Die Schafe werden gesegnet"
+     ],
+     "richtig": 1,
+     "bild": "bild-schafwaesche.jpg",
+     "bildSeite": 444,
+     "bildQuelle": "Sammlung Rudolf Engelhard"
+    },
+    {
+     "typ": "mc",
+     "frage": "Diese Reisekamera ist bis heute in Familienbesitz. Wem gehörte sie?",
+     "antwort": "Max Ostermann, der in Adorf sein „Fotografisches Atelier“ eröffnete. Ihm und seinen Nachkommen verdankt Adorf unzählige alte Fotos und Ansichtskarten",
+     "seite": 428,
+     "punkte": 2,
+     "optionen": [
+      "Apotheker Arthur Oestreich",
+      "Postbusfahrer Karl Figge",
+      "Fotograf Max Ostermann",
+      "Briefträger Meier"
+     ],
+     "richtig": 2,
+     "bild": "bild-kamera.jpg",
+     "bildSeite": 428
+    },
+    {
+     "typ": "mc",
+     "frage": "1928 entsteht hier die Adorfer Turn- und Schützenhalle. Was war daran deutschlandweit neu?",
+     "antwort": "Der erste Bau Deutschlands in genagelter Holzkonstruktion. Bis dahin waren Nägel als tragende Verbindung verboten, das Kreisbauamt hatte große Bedenken",
+     "seite": 430,
+     "punkte": 3,
+     "optionen": [
+      "Komplett ohne einen einzigen Nagel gebaut",
+      "Erste Halle mit Fußbodenheizung",
+      "Erster Bau in genagelter Holzkonstruktion",
+      "Dach aus amerikanischem Stahl"
+     ],
+     "richtig": 2,
+     "bild": "bild-halle.jpg",
+     "bildSeite": 430,
+     "bildQuelle": "Foto Ostermann"
+    },
+    {
+     "typ": "schaetz",
+     "frage": "Was kostete der Bau der Halle (32 × 26 Meter) 1928 trotz viel Eigenleistung, in Reichsmark?",
+     "antwort": "22.200 Reichsmark, größtenteils als Darlehen zu acht Prozent Zinsen und mehr",
+     "seite": 429,
+     "wert": 22200,
+     "punkte": 5,
+     "bild": "bild-halle.jpg",
+     "bildSeite": 429,
+     "bildQuelle": "Foto Ostermann"
+    }
+   ]
+  }
+ ],
+ "stechfrage": {
+  "frage": "In welchem Jahr wurde die Freiwillige Feuerwehr Adorf gegründet?",
+  "wert": 1883,
+  "seite": 390
+ }
+}
