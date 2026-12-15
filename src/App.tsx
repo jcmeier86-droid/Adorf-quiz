@@ -77,7 +77,7 @@ export default function App() {
   const me = players.find((p) => p.id === session?.playerId);
   const ctx: Ctx | null = session && room ? { api, session, room, players, answers, isHost, now, me, act, busy } : null;
   const sub = !room ? "Pubquiz zur Dorfgeschichte" : room.phase === "lobby" ? "Warteraum" : room.phase === "stech" ? "Stechfrage" : room.phase === "final" ? "Endstand" : ROUNDS[room.round].title;
-  const roundIdx = room ? (room.phase === "final" || room.phase === "stech" ? 6 : room.round) : 0;
+  const roundIdx = room ? (room.phase === "final" || room.phase === "stech" ? ROUNDS.length : room.round) : 0;
 
   let body;
   if (!session) body = <Home api={api} onSession={choose} />;

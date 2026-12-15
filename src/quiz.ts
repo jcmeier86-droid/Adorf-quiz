@@ -20,7 +20,8 @@ export interface Question {
   value: number; // nur schaetz
   points: number;
   explanation: string;
-  page: number;
+  page: number | null;
+  source: string;
   image?: string;
   imageCaption?: string;
 }
@@ -37,7 +38,8 @@ export const ROUNDS: Round[] = data.runden.map((r, ri) => ({
     value: f.wert ?? 0,
     points: f.punkte,
     explanation: f.antwort,
-    page: f.seite,
+    page: f.seite || null,
+    source: f.quelle ?? `Chronik S. ${f.seite}`,
     image: f.bild ? IMAGES[f.bild] : undefined,
     imageCaption: f.bild ? `Bild: Ortschronik S. ${f.bildSeite}${f.bildQuelle ? " · " + f.bildQuelle : ""}` : undefined,
   })),

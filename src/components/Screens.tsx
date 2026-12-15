@@ -157,7 +157,7 @@ export function Reveal({ c }: { c: Ctx }) {
       <QuestionBody q={q} />
       <div className="sol">
         <b>{q.type === "mc" ? `${"ABCD"[q.correct]}) ${q.options[q.correct]}` : q.value.toLocaleString("de-DE")}</b>
-        <p>{q.explanation} <small>Chronik S. {q.page}</small></p>
+        <p>{q.explanation} <small>{q.source}</small></p>
       </div>
       {scored && (
         <ol className="mini">

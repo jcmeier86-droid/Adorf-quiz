@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { ROUNDS } from "../quiz";
 
 export const SYMBOLS = ["▲", "◆", "●", "■"];
 
@@ -31,7 +32,7 @@ export function Header({ sub, round }: { sub: string; round: number }) {
           <p>{sub}</p>
         </div>
         <div className="steps" aria-hidden="true">
-          {Array.from({ length: 6 }, (_, i) => <span key={i} className={i < round ? "on" : i === round ? "cur" : ""} />)}
+          {Array.from({ length: ROUNDS.length }, (_, i) => <span key={i} className={i < round ? "on" : i === round ? "cur" : ""} />)}
         </div>
       </div>
     </header>

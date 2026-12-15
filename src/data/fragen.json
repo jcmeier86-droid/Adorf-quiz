@@ -421,6 +421,67 @@
      "bildQuelle": "Foto Ostermann"
     }
    ]
+  },
+  {
+   "runde": "Runde 7 · Ortsrunde",
+   "fragen": [
+    {
+     "typ": "mc",
+     "frage": "Wie hieß die kleine Burg am Mühlentor?",
+     "antwort": "Steffenburg (Ratsprotokoll 1862: „Steffensburg“), vermutlich nach Steffen von dem Scharpenberg benannt. Graf Philipp ließ sie 1507 wieder aufbauen. Die eigentliche Adorfer Burg gehörte der Familie Kumann",
+     "seite": 69,
+     "punkte": 2,
+     "optionen": [
+      "Padburg",
+      "Steffenburg",
+      "Kumannsburg",
+      "Scharpenburg"
+     ],
+     "richtig": 1
+    },
+    {
+     "typ": "mc",
+     "frage": "Welcher Familienname kommt in der Ortschronik am häufigsten vor? (Autoren, Bildquellen und Adelstitel zählen nicht.)",
+     "antwort": "Pohlmann, etwa 60 Nennungen (ungefähre Zählung im ganzen Buch). Zum Vergleich: Becker etwa 44, Erlemann etwa 35, Emde etwa 26 ohne den Autor Alfred Emde",
+     "seite": 0,
+     "quelle": "Zählung im ganzen Buch",
+     "punkte": 3,
+     "optionen": [
+      "Emde",
+      "Becker",
+      "Pohlmann",
+      "Erlemann"
+     ],
+     "richtig": 2
+    },
+    {
+     "typ": "schaetz",
+     "frage": "Wie lautet die Telefon-Durchwahl der Linde in Adorf?",
+     "antwort": "233",
+     "seite": 0,
+     "quelle": "Angabe aus dem Dorf",
+     "wert": 233,
+     "punkte": 5
+    },
+    {
+     "typ": "schaetz",
+     "frage": "Welche Hausnummer hat die Gaststätte Graf in der Gartenstraße?",
+     "antwort": "Gartenstraße 2",
+     "seite": 0,
+     "quelle": "Angabe aus dem Dorf",
+     "wert": 2,
+     "punkte": 5
+    },
+    {
+     "typ": "schaetz",
+     "frage": "Auf welchem Tabellenplatz stand die SG Adorf/Vasbeck am Ende der Saison, in der sie abgestiegen ist?",
+     "antwort": "Platz 15, danach der Abstieg",
+     "seite": 0,
+     "quelle": "Angabe aus dem Dorf",
+     "wert": 15,
+     "punkte": 5
+    }
+   ]
   }
  ],
  "stechfrage": {
