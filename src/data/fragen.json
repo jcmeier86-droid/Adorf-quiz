@@ -130,11 +130,12 @@
     },
     {
      "typ": "schaetz",
-     "frage": "Wie viele Gulden Lösegeld sollen für den Grafen am Ende insgesamt an Götz geflossen sein? (Zur Orientierung: Drei Zentner Roggen kosteten etwa einen Gulden.)",
-     "antwort": "8.900 Gulden, also rund 26.700 Zentner Roggen (gefordert waren 8.000, Teile wurden in der Burg zu Adorf übergeben)",
-     "seite": 75,
-     "wert": 8900,
-     "punkte": 5
+     "frage": "Wie hoch ist der Winsenberg bei Adorf, in Metern über NN?",
+     "antwort": "Rund 420 Meter über NN",
+     "seite": 0,
+     "wert": 420,
+     "punkte": 5,
+     "quelle": "ich-geh-wandern.de"
     }
    ]
   },
