@@ -483,6 +483,144 @@
      "punkte": 5
     }
    ]
+  },
+  {
+   "runde": "Runde 8 · Zugabe: Gestern und vorgestern",
+   "fragen": [
+    {
+     "typ": "mc",
+     "punkte": 2,
+     "frage": "Im Jahr 1922 klingelte in Adorf zum ersten Mal etwas Neues. Was?",
+     "optionen": [
+      "Das Telefon",
+      "Die Kirchenglocke elektrisch",
+      "Der Postbus",
+      "Die Straßenlaterne"
+     ],
+     "richtig": 0,
+     "antwort": "Das Telefon (1922). Das Fernsprechwählamt kam 1926 und blieb bis Oktober 1962",
+     "seite": 370
+    },
+    {
+     "typ": "mc",
+     "punkte": 2,
+     "frage": "Wer versorgte schon vor dem Anschluss ans Kreisnetz 1921 einige Häuser am Kahlenberg mit eigenem Strom?",
+     "optionen": [
+      "Die Brotfabrik",
+      "Die Adorfer Mühle",
+      "Die Apotheke",
+      "Die Schule"
+     ],
+     "richtig": 1,
+     "antwort": "Die Adorfer Mühle mit ihrer privaten Stromanlage (laut Chronik 1910). Ab Herbst 1921 hing der ganze Kreis am Netz",
+     "seite": 103
+    },
+    {
+     "typ": "schaetz",
+     "wert": 400,
+     "frage": "Das neue Fernsprechwählamt von 1926 konnte doppelt so viele Teilnehmer schalten wie das alte. Wie viele?",
+     "antwort": "400 Teilnehmer (erweiterbar bis 1.000, man dachte, das reiche 20 bis 30 Jahre)",
+     "seite": 370,
+     "punkte": 5
+    },
+    {
+     "typ": "mc",
+     "punkte": 2,
+     "frage": "Im Revolutionsjahr 1848 hielt der Aufwiegler Wirths in Adorf eine Rede. Wie äußerte sich die verkündete Freiheit bei vielen Adorfern?",
+     "optionen": [
+      "Sie gründeten sofort einen Verein",
+      "Sie ließen die Arbeit sein und waren kaum aus den Wirtshäusern zu bringen",
+      "Sie zogen geschlossen nach Arolsen",
+      "Sie schafften den Schulzwang ab"
+     ],
+     "richtig": 1,
+     "antwort": "Sie ließen Arbeit Arbeit sein und waren kaum aus den Wirtshäusern herauszubringen",
+     "seite": 90
+    },
+    {
+     "typ": "mc",
+     "punkte": 3,
+     "frage": "1848 zogen die Adorfer unter Pfarrer Hagemann nach Arolsen, um die Fürstin zu schützen. Was trug einer von ihnen (Bornemann, „Greunen“) auf der Schulter?",
+     "optionen": [
+      "Einen Dreschflegel",
+      "Eine gerade gerichtete Sense",
+      "Einen mächtigen Vorschlaghammer",
+      "Eine Mistgabel"
+     ],
+     "richtig": 2,
+     "antwort": "Einen mächtigen Vorschlaghammer. Dreschflegel und Sensen brachten die Upländer Bauern mit",
+     "seite": 91
+    }
+   ]
+  },
+  {
+   "runde": "Runde 9 · Zugabe: Lustiges und Kurioses",
+   "fragen": [
+    {
+     "typ": "mc",
+     "punkte": 1,
+     "frage": "Wie entstand das berühmte Foto der „Adorfer Luftkutscher“ von 1936?",
+     "optionen": [
+      "Mit einem echten Doppeldecker auf der Wiese",
+      "Als Fotomontage: Die Flieger saßen auf einem modellierten Wasserfass, Propeller und Häuser kamen nachträglich dazu",
+      "Aus einem Heißluftballon",
+      "Als Gemälde"
+     ],
+     "richtig": 1,
+     "antwort": "Fotomontage der Familie Ostermann: Flieger auf einem aufgeständerten Wasserfass in einer Wiese, Hintergrund, Propeller und Häuser nachträglich eingefügt. Wer die jungen Männer sind, weiß man nicht mehr",
+     "seite": 426
+    },
+    {
+     "typ": "mc",
+     "punkte": 2,
+     "frage": "1848 lebte die ärmste Klasse fast nur von Kartoffeln und etwas Kaffee. Woraus wurde der Kaffee gebrannt?",
+     "optionen": [
+      "Aus Eicheln",
+      "Aus Gerste oder Zichorien",
+      "Aus Löwenzahnwurzeln",
+      "Aus Kastanien"
+     ],
+     "richtig": 1,
+     "antwort": "Aus Gerste oder Zichorien. Brot galt schon als ausnahmsweiser Leckerbissen",
+     "seite": 86
+    },
+    {
+     "typ": "mc",
+     "punkte": 2,
+     "frage": "Wie nannten die Adorfer die neue Siedlung auf dem Rhenegger Feld, weil sie bald so groß war wie ein Nachbardorf?",
+     "optionen": [
+      "Neu-Adorf",
+      "Klein-Rhenegge",
+      "Klein-Benkhausen",
+      "Sudetenhausen"
+     ],
+     "richtig": 2,
+     "antwort": "„Klein-Benkhausen“ (35 Einfamilienhäuser in sieben Jahren, Baubeginn 1950)",
+     "seite": 438
+    },
+    {
+     "typ": "schaetz",
+     "wert": 40,
+     "frage": "1848 wollte ein Adorfer Schneidermeister, ebenfalls der Freiheit verfallen, den Schulunterricht übernehmen. Für wie viele Reichsthaler?",
+     "antwort": "40 Reichsthaler",
+     "seite": 90,
+     "punkte": 5
+    },
+    {
+     "typ": "mc",
+     "punkte": 3,
+     "frage": "Wie heißt ein Wegstück zwischen Borntosten und Giershagen noch heute?",
+     "optionen": [
+      "Am Hexenweg",
+      "Im Teufelspfad",
+      "Im Galgenknapp",
+      "Auf dem Narrengang"
+     ],
+     "richtig": 1,
+     "antwort": "„Im Teufelspfad“ (um die Gruben am Teufelspfad stritten sich 1544 Waldeck und Bredelar). Der Galgenknapp ist dagegen ein Adorfer Flurname",
+     "seite": 214
+    }
+   ]
   }
  ],
  "stechfrage": {

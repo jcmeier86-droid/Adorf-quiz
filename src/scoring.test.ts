@@ -26,11 +26,11 @@ describe("Bonus", () => {
   });
 });
 describe("Daten", () => {
-  it("7 Runden à 5 Fragen, 4 Optionen bei mc", () => {
-    expect(ROUNDS).toHaveLength(7);
+  it("9 Runden à 5 Fragen, 4 Optionen bei mc", () => {
+    expect(ROUNDS).toHaveLength(9);
     ROUNDS.forEach((r) => expect(r.questions).toHaveLength(5));
     ROUNDS.flatMap((r) => r.questions).filter((q) => q.type === "mc").forEach((q) => expect(q.options).toHaveLength(4));
-    expect(TOTAL).toBe(99);
+    expect(TOTAL).toBe(126);
     expect(titleFor(0)).toBe("Durchreisende aus Korbach");
     expect(titleFor(TOTAL)).toBe("Ehrenbürger von „Adorp“");
   });
